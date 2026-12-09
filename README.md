@@ -440,6 +440,7 @@ Discusses generation methods that produce 3DGS representations from multimodal i
 |2025|IROS|MATT-GS|[MATT-GS: Masked Attention-based 3DGS for Robot Perception and Object Detection](https://arxiv.org/abs/2503.19330) |❌|
 |2025|CVPR|ReasonGrounder|[ReasonGrounder: LVLM-Guided Hierarchical Feature Splatting for Open-Vocabulary 3D Visual Grounding and Reasoning](https://arxiv.org/abs/2503.23297) |[Code](https://zhenyangliu.github.io/ReasonGrounder/)|
 |2025|ArXiv|GVR|[Zero-shot Visual Grounding in 3D Gaussians via View Retrieval](https://arxiv.org/abs/2509.15871)|[Code](https://github.com/leviome/GVR_demos)|
+|2025|ICLR|Retri3D|[Retri3D: 3D Neural Graphics Representation Retrieval](https://openreview.net/forum?id=q3EbOXb4y1)|[Code](https://github.com/GavinGuan95/Retri3DCode)|
 
 ## ⛳ Related Survey
 
